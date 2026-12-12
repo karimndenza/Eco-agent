@@ -1,0 +1,25 @@
+[project]
+name = "eco-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "karimndenza", email = "karimndenza17@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+    "langchain>=1.6.0",
+    "langchain-core>=1.9.4",
+    "langchain-groq>=1.2.1",
+    "langchain-ollama>=1.2.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+eco-agent = "eco_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
